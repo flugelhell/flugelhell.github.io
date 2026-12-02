@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yayat Suyatna · System Analyst / Programmer</title>
+<meta name="description" content="Yayat Suyatna, System Analyst / Programmer in Majalengka, West Java. Business applications, ERP (Odoo, Sage) and system integration.">
+<meta name="author" content="Yayat Suyatna">
+<link rel="canonical" href="https://flugelhell.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Yayat Suyatna · System Analyst / Programmer">
+<meta property="og:description" content="Working with business applications, ERP and system integration.">
+<meta property="og:url" content="https://flugelhell.github.io/">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+  try {
+    var saved = localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+  } catch (e) {}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yayat Suyatna",
+  "jobTitle": "System Analyst / Programmer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Majalengka", "addressRegion": "West Java", "addressCountry": "ID" },
+  "sameAs": ["https://www.linkedin.com/in/yayat-suyatna", "https://github.com/flugelhell", "https://github.com/yayat-lyg"]
+}
+</script>
+<style>
+  :root {
+    --bg: #fafaf8;
+    --surface: #f1f1ec;
+    --ink: #161614;
+    --ink-2: #464641;
+    --mute: #74746e;
+    --line: #e3e3dc;
+    --accent: #1b4d3e;
+    --c-infra: #c9cfc5;
+    --c-erp: #7fa898;
+    --c-dev: #1b4d3e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121211; --surface: #1b1b19; --ink: #ecece8; --ink-2: #b6b6af; --mute: #85857e; --line: #2a2a27; --accent: #6db39a;
+      --c-infra: #3a403b; --c-erp: #4f7c6c; --c-dev: #6db39a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121211; --surface: #1b1b19; --ink: #ecece8; --ink-2: #b6b6af; --mute: #85857e; --line: #2a2a27; --accent: #6db39a;
+    --c-infra: #3a403b; --c-erp: #4f7c6c; --c-dev: #6db39a;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  body { background: var(--bg); color: var(--ink); font: 15.5px/1.65 "Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  .skip { position: absolute; left: -999px; top: 8px; background: var(--bg); padding: 8px 12px; }
+  .skip:focus { left: 16px; }
+
+  .container { max-width: 960px; margin: 0 auto; padding: 56px 24px 88px; }
+  .mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+
+  /* Top bar */
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 48px; font-size: 14px; }
+  .topbar nav { display: flex; gap: 18px; flex-wrap: wrap; }
+  .topbar nav a { color: var(--ink-2); }
+  .topbar nav a:hover { color: var(--ink); text-decoration: none; }
+  .theme-toggle { font: inherit; font-size: 13px; color: var(--mute); background: none; border: 1px solid var(--line); border-radius: 4px; padding: 3px 10px; cursor: pointer; }
+  .theme-toggle:hover { color: var(--ink); }
+
+  /* Intro */
+  .intro { padding-bottom: 40px; border-bottom: 1px solid var(--line); margin-bottom: 56px; }
+  h1 { font-size: clamp(34px, 5.5vw, 48px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; }
+  .title { font-size: 19px; font-weight: 500; margin-top: 8px; }
+  .place { color: var(--mute); font-size: 14.5px; margin-top: 2px; }
+  .lead { font-size: 18px; color: var(--ink-2); max-width: 620px; margin-top: 20px; line-height: 1.55; }
+  .ext { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 22px; font-size: 14.5px; }
+  .ext a { color: var(--ink); border-bottom: 1px solid var(--line); padding-bottom: 1px; }
+  .ext a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+  /* Career strip: widths are months in each kind of role */
+  .career { margin-top: 36px; }
+  .career-bar { display: flex; height: 12px; border-radius: 3px; overflow: hidden; gap: 2px; }
+  .career-bar span { display: block; }
+  .career-axis { display: flex; gap: 2px; font-size: 12.5px; color: var(--mute); margin-top: 6px; }
+  .career-axis span:last-child { display: flex; justify-content: space-between; }
+  .career-key { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px; font-size: 14px; color: var(--ink-2); }
+  .career-key i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 7px; vertical-align: -1px; }
+
+  /* Two-column sections */
+  .sec { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 32px; margin-bottom: 64px; scroll-margin-top: 24px; }
+  .sec-label { position: sticky; top: 28px; align-self: start; }
+  .sec-label h2 { font-size: 15px; font-weight: 600; color: var(--ink); }
+  .sec-note { font-size: 13.5px; color: var(--mute); margin-top: 8px; line-height: 1.5; }
+
+  .about p { color: var(--ink-2); margin-bottom: 14px; }
+  .about p:last-child { margin-bottom: 0; }
+
+  .project { padding: 26px 0; border-top: 1px solid var(--line); }
+  .project:first-child { padding-top: 0; border-top: 0; }
+  .p-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; }
+  .p-title { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; }
+  .p-year { font-size: 13px; color: var(--mute); white-space: nowrap; }
+  .p-org { font-size: 13.5px; color: var(--accent); font-weight: 500; margin: 2px 0 10px; }
+  .pilot { font-size: 12px; font-weight: 500; color: var(--mute); border: 1px solid var(--line); border-radius: 3px; padding: 0 6px; margin-left: 8px; vertical-align: 2px; }
+  .p-desc { color: var(--ink-2); margin-bottom: 10px; }
+  .p-part { font-size: 14.5px; color: var(--ink-2); border-left: 2px solid var(--line); padding-left: 12px; margin-bottom: 14px; }
+  .p-part b { color: var(--ink); font-weight: 600; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-size: 12px; background: var(--surface); color: var(--ink-2); padding: 2px 8px; border-radius: 3px; }
+  .small-list { list-style: none; }
+  .small-list li { padding: 6px 0; color: var(--ink-2); }
+  .small-list b { color: var(--ink); font-weight: 600; }
+
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 16px; padding: 14px 0; border-top: 1px solid var(--line); flex-wrap: wrap; }
+  .row:first-child { padding-top: 0; border-top: 0; }
+  .r-title { font-weight: 600; }
+  .r-org { font-size: 14px; color: var(--ink-2); }
+  .r-date { font-size: 13px; color: var(--mute); white-space: nowrap; }
+
+  .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; }
+  .skills h3 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+  .skills p { font-size: 14.5px; color: var(--ink-2); line-height: 1.55; }
+
+  footer { margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 13.5px; color: var(--mute); }
+
+  /* Project images */
+  .shot {
+    margin: 4px 0 16px;
+  }
+
+  .shot button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+    cursor: zoom-in;
+  }
+
+  .shot img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .shot figcaption,
+  .flow-note {
+    font-size: 13px;
+    color: var(--mute);
+    margin-top: 6px;
+  }
+
+  .flow-note {
+    margin: 0 0 16px;
+  }
+
+  .shot figcaption a {
+    color: var(--accent);
+  }
+
+  /* Simple flow diagram (Sage sync) */
+  .flow {
+    display: flex;
+    align-items: stretch;
+    margin: 4px 0 6px;
+  }
+
+  .flow-node {
+    flex: 1;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 12px 14px;
+    background: var(--surface);
+  }
+
+  .flow-node b {
+    display: block;
+    font-size: 14px;
+    color: var(--ink);
+  }
+
+  .flow-node span {
+    font-size: 13px;
+    color: var(--mute);
+  }
+
+  .flow-arrow {
+    flex: 0 0 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    font-size: 18px;
+  }
+
+  .flow-arrow::before {
+    content: "\2192";
+  }
+
+  .flow-arrow.two::before {
+    content: "\21C4";
+  }
+
+  /* Image viewer */
+  dialog.viewer {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    max-width: 96vw;
+    max-height: 92vh;
+    margin: auto;
+  }
+
+  dialog.viewer::backdrop {
+    background: rgba(0, 0, 0, 0.82);
+  }
+
+  dialog.viewer img {
+    display: block;
+    max-width: 96vw;
+    max-height: 86vh;
+    border-radius: 6px;
+    background: #fff;
+  }
+
+  dialog.viewer button {
+    margin-top: 10px;
+    font: inherit;
+    font-size: 14px;
+    color: #fff;
+    background: none;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 4px;
+    padding: 4px 12px;
+    cursor: pointer;
+  }
+
+
+  /* Wide layout: text left, images right */
+  .container { max-width: 1280px; }
+  .project.has-media { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 36px; align-items: start; }
+  .p-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .p-media > * { grid-column: span 2; }
+  .p-media .shot { margin: 0; }
+  .p-media .shot + .shot { grid-column: span 1; }
+  .p-media .shot + .shot figcaption { font-size: 12.5px; }
+  .p-media .flow { flex-direction: column; margin: 0; }
+  .p-media .flow-arrow { flex-basis: 26px; }
+  .p-media .flow-arrow.two::before { content: "\21C5"; }
+  .p-media .flow-note { margin: 0; }
+  .project:not(.has-media) { max-width: calc(50% - 18px); }
+  @media (max-width: 1000px) {
+    .project:not(.has-media) { max-width: none; }
+    .project.has-media { grid-template-columns: minmax(0, 1fr); }
+    .p-media { margin-top: 16px; }
+  }
+
+  @media (max-width: 768px) {
+    .container { padding: 32px 20px 64px; }
+    .sec { grid-template-columns: minmax(0, 1fr); gap: 14px; margin-bottom: 48px; }
+    .sec-label { position: static; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+    .skills { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+    .flow { flex-direction: column; }
+    .flow-arrow { flex-basis: 28px; }
+    .flow-arrow::before { content: "\2193"; }
+    .flow-arrow.two::before { content: "\21C5"; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="container">
+  <div class="topbar">
+    <a href="#top" style="color:var(--ink);font-weight:600">Yayat Suyatna</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-toggle" type="button" id="theme-toggle">Theme</button>
+    </nav>
+  </div>
+
+  <header class="intro" id="top">
+    <h1>Yayat Suyatna</h1>
+    <p class="title">System Analyst / Programmer</p>
+    <p class="place">Majalengka, West Java, Indonesia</p>
+    <p class="lead">I work with business applications, ERP and system integration. Currently at PT LYG Garment Indonesia, maintaining and developing internal manufacturing applications built with Laravel.</p>
+    <div class="ext">
+      <a href="https://www.linkedin.com/in/yayat-suyatna" rel="me">LinkedIn</a>
+      <a href="https://github.com/flugelhell" rel="me">GitHub (personal)</a>
+      <a href="https://github.com/yayat-lyg" rel="me">GitHub (work)</a>
+    </div>
+
+    <div class="career" aria-label="Career by type of work, 2011 to present">
+      <div class="career-bar" id="career-bar"></div>
+      <div class="career-axis mono" id="career-axis"></div>
+      <div class="career-key">
+        <span><i style="background:var(--c-infra)"></i>IT infrastructure &amp; support</span>
+        <span><i style="background:var(--c-erp)"></i>ERP implementation &amp; Odoo development</span>
+        <span><i style="background:var(--c-dev)"></i>Application development &amp; analysis</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="sec" id="about">
+      <div class="sec-label"><h2>About</h2></div>
+      <div class="about">
+        <p>I started in IT infrastructure and support. At PT Sarinah I moved from IT Staff into the Odoo ERP implementation, and later worked on custom Odoo modules, integrations and smaller applications. Since 2024 I have been at PT LYG Garment Indonesia as a System Analyst / Programmer.</p>
+        <p>My work covers both existing applications and new features: talking with users to understand how the process actually runs, turning that into requirements, then building, testing and supporting the result. Day to day that includes troubleshooting, writing and tuning database queries, and keeping integrations with Sage ERP running.</p>
+        <p>I would describe myself as a practical generalist. I have experience across application development, ERP, databases and infrastructure, and I am not an expert in every technology on this page. When a problem is new to me, I learn what I need to solve it.</p>
+      </div>
+    </section>
+
+    <section class="sec" id="projects">
+      <div class="sec-label">
+        <h2>Selected projects</h2>
+        <p class="sec-note">Most are company projects, so the source code is private. I am happy to explain how they work in an interview.</p>
+      </div>
+      <div>
+        <article class="project has-media">
+          <div class="p-text">
+            <div class="p-head"><h3 class="p-title">Sage ERP data synchronization</h3><span class="p-year mono">2026</span></div>
+            <p class="p-org">PT LYG Garment Indonesia</p>
+            <p class="p-desc">Synchronization of purchase, sales and work orders between Sage ERP and the internal manufacturing application. New records now arrive within about 1–4 minutes, and the data matches Sage across both factory sites. I also investigated duplicate stock postings to Sage, found the cause (a transaction gap between MySQL and Sage) and corrected it.</p>
+            <p class="p-part"><b>My part:</b> worked on improving the sync jobs, checked the results against Sage, and handled the duplicate-posting investigation. The application itself is maintained by a team of developers.</p>
+            <div class="tags mono"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">SQL Server</span></div>
+          </div>
+          <div class="p-media">
+            <div class="flow" role="img" aria-label="Scheduled sync jobs pull master data from Sage ERP into the manufacturing application and push stock movements back to Sage ERP">
+              <div class="flow-node"><b>Sage ERP</b><span>Master data (purchase, sales, work orders) and stock movement transactions, on SQL Server</span></div>
+              <div class="flow-arrow two" aria-hidden="true"></div>
+              <div class="flow-node"><b>Scheduled sync jobs</b><span>Pull: orders from Sage<br>Push: stock movements to Sage</span></div>
+              <div class="flow-arrow two" aria-hidden="true"></div>
+              <div class="flow-node"><b>Manufacturing app</b><span>Internal system (MySQL), two factory sites</span></div>
+            </div>
+            <p class="flow-note">Simplified flow: data is pulled from Sage and stock movements are pushed back. There is no screenshot because this work runs in the background.</p>
+          </div>
+        </article>
+
+        <article class="project has-media">
+          <div class="p-text">
+            <div class="p-head"><h3 class="p-title">Warehouse, inspection and cutting application</h3><span class="p-year mono">2024 – present</span></div>
+            <p class="p-org">PT LYG Garment Indonesia</p>
+            <p class="p-desc">An existing mobile application was rebuilt as a web application for the warehouse, inspection and cutting processes, with stock movements integrated with Sage ERP. I also optimized a shared stock-on-hand query, which became about 30x faster and was tested against 1,106 locations.</p>
+            <p class="p-part"><b>My part:</b> helped rebuild the application, including the Sage integration, and continue to maintain these modules and fix issues.</p>
+            <div class="tags mono"><span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">MySQL</span></div>
+          </div>
+          <div class="p-media">
+            <figure class="shot">
+              <button type="button" data-full="images/warehouse-cycle-count.webp" aria-label="Enlarge image: Cycle count report showing progress per warehouse location"><img src="images/warehouse-cycle-count.webp" alt="Cycle count report showing progress per warehouse location" width="1490" height="589" loading="lazy"></button>
+              <figcaption>Fabric cycle count report, one of the warehouse modules. Staff names are blurred.</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-full="images/fabric-location.webp" aria-label="Enlarge image: Fabric location view showing warehouse racks and bins colored by status, with a stock summary per location group"><img src="images/fabric-location.webp" alt="Fabric location view showing warehouse racks and bins colored by status, with a stock summary per location group" width="1870" height="732" loading="lazy"></button>
+              <figcaption>Fabric location view: racks and bins by warehouse area, with a stock summary per location group.</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-full="images/fabric-track.webp" aria-label="Enlarge image: Fabric information page for one scanned roll, with its track record from receiving through inspection, spreading, cutting and scrap"><img src="images/fabric-track.webp" alt="Fabric information page for one scanned roll, with its track record from receiving through inspection, spreading, cutting and scrap" width="1421" height="927" loading="lazy"></button>
+              <figcaption>Roll information and track record, from receiving and inspection to spreading, cutting and scrap. Order numbers, style and staff names are blurred.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project has-media">
+          <div class="p-text">
+            <div class="p-head"><h3 class="p-title">Weighing machine application<span class="pilot">Pilot</span></h3><span class="p-year mono">2026</span></div>
+            <p class="p-org">PT LYG Garment Indonesia</p>
+            <p class="p-desc">A desktop application that reads live weight from a Matrix A12E scale over RS232/USB and provides it to other applications through a local REST API. It is being tried for weighing scrap and is not yet integrated with the manufacturing application.</p>
+            <p class="p-part"><b>My part:</b> defined the concept and requirements, set up the scale connection and tested it with the real scale. The code was written with AI-assisted development.</p>
+            <div class="tags mono"><span class="tag">Electron</span><span class="tag">Vue 3</span><span class="tag">Bun</span><span class="tag">Express</span></div>
+          </div>
+          <div class="p-media">
+            <figure class="shot">
+              <button type="button" data-full="images/weighing-scale.webp" aria-label="Enlarge image: Scale indicator showing a reading of 8.0 kg during the scrap weighing trial"><img src="images/weighing-scale.webp" alt="Scale indicator showing a reading of 8.0 kg during the scrap weighing trial" width="1050" height="555" loading="lazy"></button>
+              <figcaption>Scale indicator during the scrap weighing trial. <a href="https://drive.google.com/file/d/1NZfgYGfUP5xT3NyOXnESZ2mikQG1-FiQ/view" target="_blank" rel="noopener">Watch the 1-minute demo video</a>.</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-full="images/weighing-dashboard.webp" aria-label="Enlarge image: Weighing app dashboard showing the current weight, device details and local API address"><img src="images/weighing-dashboard.webp" alt="Weighing app dashboard showing the current weight, device details and local API address" width="1414" height="754" loading="lazy"></button>
+              <figcaption>Desktop app dashboard: live weight reading, device details and the local API endpoint. The IP address is blurred.</figcaption>
+            </figure>
+            <figure class="shot">
+              <button type="button" data-full="images/weighing-settings.webp" aria-label="Enlarge image: Weighing app settings page with serial port settings, local API server controls and API reference"><img src="images/weighing-settings.webp" alt="Weighing app settings page with serial port settings, local API server controls and API reference" width="1420" height="753" loading="lazy"></button>
+              <figcaption>Settings page: serial port, local API server with an access key, and the API reference. The key is blurred.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project has-media">
+          <div class="p-text">
+            <div class="p-head"><h3 class="p-title">Barcode label printing</h3><span class="p-year mono">2023 – 2024</span></div>
+            <p class="p-org">PT Sarinah</p>
+            <p class="p-desc">A C# desktop application integrated with Odoo, so regional branches could print their own barcode labels instead of having them printed and shipped from head office.</p>
+            <p class="p-part"><b>My part:</b> developed the application.</p>
+            <div class="tags mono"><span class="tag">C#</span><span class="tag">Odoo</span></div>
+          </div>
+          <div class="p-media">
+            <figure class="shot">
+              <button type="button" data-full="images/barcode-app.webp" aria-label="Enlarge image: Odoo Barcode Printing Tools window with printer settings and product code input"><img src="images/barcode-app.webp" alt="Odoo Barcode Printing Tools window with printer settings and product code input" width="1061" height="428" loading="lazy"></button>
+              <figcaption>The barcode printing tool. Product data is pulled from Odoo through its API.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project has-media">
+          <div class="p-text">
+            <div class="p-head"><h3 class="p-title">Airport sales reporting</h3><span class="p-year mono">2023 – 2024</span></div>
+            <p class="p-org">PT Sarinah</p>
+            <p class="p-desc">Scheduled Python scripts that send sales data from Sarinah's airport stores to the airport operators' systems, as required for each tenant.</p>
+            <p class="p-part"><b>My part:</b> developed and maintained the scripts.</p>
+            <div class="tags mono"><span class="tag">Python</span><span class="tag">PostgreSQL</span><span class="tag">cron</span></div>
+          </div>
+          <div class="p-media">
+            <figure class="shot">
+              <button type="button" data-full="images/airport-flow.webp" aria-label="Enlarge image: Flow from Odoo POS to PostgreSQL, then a scheduled script sends data to a third-party API"><img src="images/airport-flow.webp" alt="Flow from Odoo POS to PostgreSQL, then a scheduled script sends data to a third-party API" width="794" height="271" loading="lazy"></button>
+              <figcaption>Purchases at the counter are stored by Odoo POS; a scheduled script sends them to the airport operator's API.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="p-head"><h3 class="p-title">Odoo ERP implementation and development</h3><span class="p-year mono">2022 – 2024</span></div>
+          <p class="p-org">PT Sarinah</p>
+          <p class="p-desc">Implementation of Odoo ERP, followed by in-house development after the vendor handover: custom modules, enhancements and integrations, including a customer loyalty platform.</p>
+          <p class="p-part"><b>My part:</b> during implementation, coordinated between users and the vendor's consultants, tested, trained users and handled data import. After handover, developed custom modules in Python and supported the system.</p>
+          <div class="tags mono"><span class="tag">Odoo</span><span class="tag">Python</span><span class="tag">Web service APIs</span></div>
+        </article>
+
+        <article class="project">
+          <div class="p-head"><h3 class="p-title">Smaller internal tools</h3><span class="p-year mono">2018 – 2024</span></div>
+          <p class="p-org">PT Sarinah</p>
+          <ul class="small-list">
+            <li><b>HRIS middleware.</b> Provided data from Talenta to the holding company (Node.js, PostgreSQL).</li>
+            <li><b>Monitoring dashboard.</b> Showed MikroTik router traffic and IoT sensor readings (Electron).</li>
+            <li><b>WhatsApp e-tickets.</b> Sent e-tickets to customers after purchase (Python).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" id="experience">
+      <div class="sec-label"><h2>Experience</h2></div>
+      <div>
+        <div class="row"><div><div class="r-title">System Analyst / Programmer</div><div class="r-org">PT LYG Garment Indonesia</div></div><div class="r-date mono">Mar 2024 – Present</div></div>
+        <div class="row"><div><div class="r-title">IT Application &amp; Development</div><div class="r-org">PT Sarinah</div></div><div class="r-date mono">Jan 2023 – Mar 2024</div></div>
+        <div class="row"><div><div class="r-title">ERP Developer / System Implementer</div><div class="r-org">PT Sarinah</div></div><div class="r-date mono">Jan 2022 – Dec 2022</div></div>
+        <div class="row"><div><div class="r-title">IT Staff</div><div class="r-org">PT Sarinah</div></div><div class="r-date mono">Aug 2018 – Dec 2021</div></div>
+        <div class="row"><div><div class="r-title">System Engineer / IT Support</div><div class="r-org">PT Binareka Tatamandiri</div></div><div class="r-date mono">Dec 2011 – Jul 2018</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="skills">
+      <div class="sec-label"><h2>Technical skills</h2><p class="sec-note">Grouped by how often I use them, not by level.</p></div>
+      <div class="skills">
+        <div><h3>Used day to day</h3><p>PHP, Laravel, JavaScript, jQuery, MySQL, Git</p></div>
+        <div><h3>ERP</h3><p>Odoo (implementation, custom modules), Sage ERP (integration)</p></div>
+        <div><h3>Used in projects</h3><p>Python, Node.js, C#, PostgreSQL, SQL Server, REST APIs</p></div>
+        <div><h3>Infrastructure</h3><p>Linux, Windows, MikroTik, basic server and database administration</p></div>
+        <div><h3>Other</h3><p>Requirements gathering, business process analysis</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="education">
+      <div class="sec-label"><h2>Education</h2></div>
+      <div>
+        <div class="row"><div><div class="r-title">Computer Science, Informatics</div><div class="r-org">Mercu Buana University</div></div><div class="r-date mono">2012 – 2017</div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="contact">
+      <div class="sec-label"><h2>Contact</h2></div>
+      <div class="about">
+        <p>The best way to reach me is through <a href="https://www.linkedin.com/in/yayat-suyatna">LinkedIn</a>. My code is on <a href="https://github.com/flugelhell">GitHub (personal)</a> and <a href="https://github.com/yayat-lyg">GitHub (work)</a>, though most company repositories are private.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year">2026</span> Yayat Suyatna</span>
+    <span>Majalengka, West Java</span>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    // Career strip: months spent in each kind of role, oldest first.
+    var now = new Date();
+    var monthsSince = function (y, m) { return (now.getFullYear() - y) * 12 + (now.getMonth() - m) + 1; };
+    var parts = [
+      { months: 121, from: "2011", color: "var(--c-infra)", label: "IT infrastructure and support, Dec 2011 to Dec 2021" },
+      { months: 26, from: "2022", color: "var(--c-erp)", label: "ERP implementation and Odoo development, Jan 2022 to Feb 2024" },
+      { months: Math.max(1, monthsSince(2024, 2)), from: "2024", color: "var(--c-dev)", label: "Application development and analysis, Mar 2024 to now" }
+    ];
+    var bar = document.getElementById("career-bar");
+    var axis = document.getElementById("career-axis");
+    parts.forEach(function (p) {
+      var s = document.createElement("span");
+      s.style.flex = String(p.months);
+      s.style.background = p.color;
+      s.title = p.label;
+      bar.appendChild(s);
+      var a = document.createElement("span");
+      a.style.flex = String(p.months);
+      a.textContent = p.from;
+      axis.appendChild(a);
+    });
+    var last = axis.lastChild, nowLabel = document.createElement("span");
+    nowLabel.textContent = "now";
+    last.textContent = "";
+    last.appendChild(document.createTextNode("2024"));
+    last.appendChild(nowLabel);
+
+    // Theme toggle
+    var root = document.documentElement;
+    var button = document.getElementById("theme-toggle");
+    function current() {
+      if (root.dataset.theme) return root.dataset.theme;
+      return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    }
+    function label() {
+      var next = current() === "dark" ? "light" : "dark";
+      button.textContent = next === "dark" ? "Dark" : "Light";
+      button.setAttribute("aria-label", "Switch to " + next + " theme");
+    }
+    button.addEventListener("click", function () {
+      var next = current() === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      label();
+    });
+    label();
+    document.getElementById("year").textContent = now.getFullYear();
+  })();
+</script>
+<dialog class="viewer" id="viewer" aria-label="Enlarged image">
+  <img id="viewer-img" src="" alt="">
+  <button type="button" id="viewer-close">Close</button>
+</dialog>
+
+<script>
+  (function () {
+    var dlg = document.getElementById("viewer");
+    var img = document.getElementById("viewer-img");
+    if (!dlg || typeof dlg.showModal !== "function") return;
+    document.querySelectorAll(".shot button[data-full]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var thumb = btn.querySelector("img");
+        img.src = btn.getAttribute("data-full");
+        img.alt = thumb ? thumb.alt : "";
+        dlg.showModal();
+      });
+    });
+    document.getElementById("viewer-close").addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+  })();
+</script>
+
+</body>
+</html>
